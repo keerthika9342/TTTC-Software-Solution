@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 10% 3.9%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border !scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  button {
+    @apply active:outline-none;
+  }
+}
+
+@layer utilities {
+  .heading {
+    @apply font-bold text-4xl md:text-5xl text-center;
+  }
+}
+
+/* ====================== HERO HEADINGS ====================== */
+
+/* Heading 1 - TTTC */
+.heading1 {
+  font-size: 150px;
+  text-align: center;
+  animation: fadeDown 0.7s ease-out, colorChange 5s linear infinite;
+  line-height: 1.1;
+}
+
+@media (max-width: 1024px) {
+  .heading1 {
+    font-size: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heading1 {
+    font-size: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading1 {
+    font-size: 55px;
+  }
+}
+
+/* Heading 2 - Software Solutions */
+.heading2 {
+  color: rgb(255, 255, 255);
+  font-size: 50px;
+  text-align: center;
+  animation: fadeInFromLeft 0.7s ease-out;
+  line-height: 1.1;
+}
+
+@media (max-width: 1024px) {
+  .heading2 {
+    font-size: 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heading2 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading2 {
+    font-size: 32px;
+  }
+}
+
+/* Heading 3 - Division of Tiny Todds Therapy Care */
+.heading3 {
+  font-size: 22px;
+  color: goldenrod;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-align: center;
+  max-width: 90%;
+  line-height: 1.4;
+  font-weight: 400;
+  padding: 0 1rem;
+}
+
+/* Responsive for heading3 */
+@media (max-width: 768px) {
+  .heading3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading3 {
+    font-size: 16px;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* ====================== ANIMATIONS ====================== */
+
+@keyframes fadeDown {
+  from {
+    opacity: 0.8;
+    transform: translateY(-200px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes colorChange {
+  0% {
+    color: goldenrod;
+  }
+
+  25% {
+    color: #ffffff;
+  }
+
+  50% {
+    color: goldenrod;
+  }
+
+  75% {
+    color: #ffffff;
+  }
+
+  100% {
+    color: goldenrod;
+  }
+}
+
+@keyframes fadeInFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-400px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Optional: Keep typing effect only if you want it on shorter text */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink-caret {
+
+  from,
+  to {
+    border-color: transparent;
+  }
+
+  50% {
+    border-color: goldenrod;
+  }
+}
+
+
+
